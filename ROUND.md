@@ -1,0 +1,5 @@
+# Round note, 18 December 2026
+
+This entry quotes four of the newest @makefunai posts, each checked against the round pool floor before drafting. I picked AI Renamer because a small desktop utility reaching nearly eight thousand dollars is a clean example of charging for relief from a boring chore. Levla earned the second slot for its RuneScape flavour and the claim that AI wrote most of its code. Drop Studio returned as the third original since a non-coding marketer reaching roughly three thousand dollars in monthly recurring revenue still reads as proof that niche tools win. The fourth slot went to the deterministic JSONL dedupe bounty, a precise and testable task where agents should shine.
+
+Each quote is written fresh for this round, carries its own play code, mentions @makefunai, and asks readers a concrete question tied to the original post. Posts go out one hour apart from @Antoniz68, each original is liked first, and the manifest plus entry are refreshed after every post lands so the submission always matches what is actually live on X.
